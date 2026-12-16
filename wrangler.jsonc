@@ -23,11 +23,6 @@
     // Never delete dashboard variables on deploy (secrets are always preserved).
     "keep_vars": true,
 
-    "vars": {
-        "TELEGRAM_TOKEN": "9094185082:AAHVe2Yj_ai-kpa68GEMWPjYAmhDaBfD9xY",
-        "ADMIN_ID": "7868900179"
-    },
-
     // Workers AI binding, used by the `workers` API format in the admin panel.
     // Declared here rather than added in the dashboard: `wrangler deploy` reconciles
     // bindings from this file, so a dashboard-only binding is dropped on the next
